@@ -1,0 +1,10 @@
+hire_ai/
+__pycache__/
+*.pyc
+.env
+uploads/
+node_modules/
+dist/
+build/
+.vscode/
+.idea/
